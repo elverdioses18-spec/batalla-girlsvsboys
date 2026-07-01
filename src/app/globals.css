@@ -24,3 +24,106 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+@keyframes respirar {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.animate-respirar {
+  animation: respirar 2.2s ease-in-out infinite;
+}
+@keyframes energiaGirls {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+
+  to {
+    transform: translateX(620px);
+    opacity: 0;
+  }
+}
+
+@keyframes energiaBoys {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+
+  to {
+    transform: translateX(-620px);
+    opacity: 0;
+  }
+}
+
+.animate-energia-girls {
+  animation: energiaGirls 800ms linear forwards;
+}
+
+.animate-energia-boys {
+  animation: energiaBoys 800ms linear forwards;
+}
+.brillo-personaje {
+  animation: brilloPersonaje 700ms ease-out;
+}
+
+@keyframes brilloPersonaje {
+  0% {
+    filter: brightness(1);
+    transform: scale(1);
+  }
+
+  20% {
+    filter:
+      brightness(2.8)
+      drop-shadow(0 0 20px #fff)
+      drop-shadow(0 0 40px #fff)
+      drop-shadow(0 0 70px #fff);
+    transform: scale(1.03);
+  }
+
+  40% {
+    filter:
+      brightness(2.3)
+      drop-shadow(0 0 18px #fff)
+      drop-shadow(0 0 35px #fff)
+      drop-shadow(0 0 60px #fff);
+  }
+
+  100% {
+    filter: brightness(1);
+    transform: scale(1);
+  }
+}
+@keyframes rayoFlash {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+
+  15% {
+    opacity: 1;
+  }
+
+  85% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(1.05);
+  }
+}
+
+.animate-rayo-flash {
+  animation: rayoFlash 90ms linear forwards;
+}
